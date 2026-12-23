@@ -1,0 +1,40 @@
+# robots.txt for Midnight Maddog DJ Solutions
+# https://midnightmaddog.github.io/MidnightMaddog/
+# Allow traditional search engines and AI chat/search discovery crawlers.
+
+User-agent: *
+Allow: /
+
+# OpenAI crawlers
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Google search and AI crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Perplexity crawler
+User-agent: PerplexityBot
+Allow: /
+
+# Anthropic crawler
+User-agent: ClaudeBot
+Allow: /
+
+# Bing and Apple crawlers
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://midnightmaddog.github.io/MidnightMaddog/sitemap.xml
